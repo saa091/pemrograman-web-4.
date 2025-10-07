@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me - Tema Maroon</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FDF5E6; /* Latar belakang halaman warna krem */
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 700px; /* Sedikit lebih lebar untuk biodata */
+            margin: auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #800000; /* Warna judul: Maroon */
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #800000;
+        }
+
+        /* PERUBAHAN UTAMA DI SINI */
+        p {
+            font-size: 16px;
+            line-height: 1.8; /* Sedikit lebih tinggi untuk keterbacaan */
+            color: #333;
+            display: flex; /* Mengaktifkan Flexbox */
+            margin: 10px 0; /* Memberi jarak antar baris */
+        }
+
+        strong {
+            font-weight: bold;
+            flex-basis: 200px; /* Menetapkan lebar dasar untuk label */
+            flex-shrink: 0; /* Mencegah label menyusut */
+            color: #000;
+        }
+        
+        /* Menambahkan titik dua secara otomatis melalui CSS */
+        strong::after {
+            content: ":";
+            float: right;
+            margin-right: 10px;
+        }
+        
+        /* Style untuk tombol kembali */
+        .back-button {
+            display: inline-block;
+            background-color: #800000;
+            color: #ffffff;
+            padding: 10px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #A52A2A;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>About Me</h1>
+    
+        <img src="sasa imut.jpg" alt="Foto Profil Saya">
+        
+        <p><strong>Nama</strong> Agistha Aulia Nur Afifah</p>
+        <p><strong>Tempat Tanggal Lahir</strong> Samarinda, 10 September 2006</p>
+        <p><strong>Jenis Kelamin</strong> Perempuan</p>
+        <p><strong>NIM</strong> 2411102441145</p>
+        <p><strong>Kelas</strong> A</p>
+        <p><strong>Jurusan</strong> Teknik Informatika</p>
+        <p><strong>Hobi</strong> Menyanyi, Memasak, Membaca</p>
+    
+        <p style="text-align:center; margin-top:30px; display: block;">
+            <a href="latihan-soal-2.html" class="back-button">Kembali ke Home</a>
+        </p>
+    </div>
+
+</body>
+</html>

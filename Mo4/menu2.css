@@ -1,0 +1,100 @@
+/* Menggunakan font yang lebih modern dan reset dasar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FDF5E6; /* Latar belakang halaman warna krem (Old Lace) */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Kontainer utama untuk memberikan bayangan dan batas */
+.container {
+    max-width: 960px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul utama */
+.main-title {
+    text-align: center;
+    color: #800000; /* Warna judul utama: Maroon */
+    margin-bottom: 30px;
+    border-bottom: 2px solid #EAE0D5; /* Garis bawah krem tua */
+    padding-bottom: 15px;
+}
+
+/* ===== STYLING MENU NAVIGASI ===== */
+
+/* Wrapper untuk navigasi */
+.navbar {
+    background-color: #800000; /* Warna menu utama: Maroon */
+    border-radius: 6px;
+    padding: 0;
+}
+
+/* Menghilangkan bullet points dan margin default dari list */
+.navbar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex; /* Menggunakan flexbox untuk menu horizontal */
+}
+
+/* Item menu utama */
+.navbar ul li {
+    position: relative;
+}
+
+/* Link pada menu utama */
+.navbar ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: #ffffff; /* Warna teks putih agar kontras */
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Efek saat kursor di atas link menu utama */
+.navbar ul li a:hover {
+    background-color: #A52A2A; /* Warna hover: Coklat kemerahan (Brown) */
+    color: #ffffff;
+}
+
+/* ===== STYLING DROPDOWN MENU ===== */
+
+/* List dropdown (disembunyikan secara default) */
+.navbar ul ul {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color: #4A0404; /* Warna dropdown: Merah sangat tua */
+    border-radius: 0 0 6px 6px;
+    min-width: 220px;
+    box-shadow: 0 8px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* Memunculkan dropdown saat parent li di-hover */
+.navbar ul li:hover > ul {
+    display: block;
+}
+
+/* Mengatur agar item dropdown menjadi vertikal */
+.navbar ul ul li {
+    width: 100%;
+}
+
+/* Link pada item dropdown */
+.navbar ul ul li a {
+    padding: 12px 20px;
+    font-weight: normal;
+}
+
+/* Efek saat kursor di atas link dropdown */
+.navbar ul ul li a:hover {
+    background-color: #A52A2A; /* Warna hover sama untuk konsistensi */
+}
